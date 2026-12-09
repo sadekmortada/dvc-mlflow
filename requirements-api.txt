@@ -1,0 +1,4 @@
+fastapi==0.128.2
+uvicorn[standard]>=0.34,<1
+mlflow==3.18.1
+scikit-learn==1.7.2

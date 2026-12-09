@@ -1,0 +1,10 @@
+.git
+.github
+.venv
+__pycache__
+*.pyc
+.ipynb_checkpoints
+notebooks
+README.md
+README_LINKS.md
+*.zip
