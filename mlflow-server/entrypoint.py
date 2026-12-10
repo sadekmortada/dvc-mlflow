@@ -45,6 +45,7 @@ def main() -> None:
         "server",
         "--host", "0.0.0.0",
         "--port", port,
+        "--workers", "1",
         "--backend-store-uri", database_url,
         "--artifacts-destination", artifact_destination,
         "--app-name", "basic-auth",
