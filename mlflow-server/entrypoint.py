@@ -46,7 +46,6 @@ def main() -> None:
         "--host", "0.0.0.0",
         "--port", port,
         "--workers", "1",
-        "--gunicorn-opts=--timeout 120",
         "--backend-store-uri", database_url,
         "--artifacts-destination", artifact_destination,
         "--app-name", "basic-auth",
