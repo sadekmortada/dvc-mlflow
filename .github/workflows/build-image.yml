@@ -2,11 +2,10 @@
 name: Build and publish FastAPI image
 
 on:
-  workflow_dispatch:
-
   # Enable automatic builds after initial setup:
-  # push:
-  #   branches: ["main"]
+  push:
+    branches: ["main"]
+  workflow_dispatch:
 
 permissions:
   contents: read
